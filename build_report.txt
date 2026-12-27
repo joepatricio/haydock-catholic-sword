@@ -1,0 +1,183 @@
+========================================================================
+HAYDOCK CATHOLIC BIBLE COMMENTARY — SWORD MODULE BUILD REPORT
+========================================================================
+Source EPUB:          Haydock Catholic Bible Comment - Haydock_ George Leo_3948.epub
+OSIS XML:             haydock.osis.xml (10,293,159 bytes)
+Output Archive:       Haydock_Catholic.zip (5,786,674 bytes)
+Versification:        Catholic (-v Catholic -z)
+Books Parsed:         73 / 73
+Chapters Parsed:      1334
+Unique Verse Entries: 20,730
+
+1. DEUTEROCANONICAL COVERAGE VERIFICATION
+------------------------------------------------------------------------
+  Tob    (Tobias / Tobit):  174 verse entries
+  Jdt    (Judith):  214 verse entries
+  Esth   (Esther (ch. 1-10 + Additions ch. 11-16 in Esth.10.3)):  117 verse entries
+  Wis    (Wisdom):  202 verse entries
+  Sir    (Ecclesiasticus / Sirach):  949 verse entries
+  Bar    (Baruch (incl. ch. 6 Epistle of Jeremias)):  105 verse entries
+  Dan    (Daniel (incl. ch. 3 Song of Three, ch. 13 Susanna, ch. 14 Bel)):  280 verse entries
+  1Macc  (1 Machabees):  386 verse entries
+  2Macc  (2 Machabees):  277 verse entries
+  - Additions to Esther (Esth ch. 11-16): 63 verse notes preserved in Esth.10.3
+  - Daniel ch. 13-14 (Susanna & Bel):     32 verse notes inside Dan
+  - Baruch ch. 6 (Epistle of Jeremias):   29 verse notes inside Bar
+
+2. PER-BOOK VERSE ENTRY COUNTS (ALL 73 BOOKS)
+------------------------------------------------------------------------
+   1. Gen     :  730
+   2. Exod    :  586
+   3. Lev     :  456
+   4. Num     :  535
+   5. Deut    :  602
+   6. Josh    :  381
+   7. Judg    :  438
+   8. Ruth    :   61
+   9. 1Sam    :  582
+  10. 2Sam    :  466
+  11. 1Kgs    :  507
+  12. 2Kgs    :  467
+  13. 1Chr    :  520
+  14. 2Chr    :  475
+  15. Ezra    :  144
+  16. Neh     :  216
+  17. Tob     :  174
+  18. Jdt     :  214
+  19. Esth    :  117
+  20. 1Macc   :  386
+  21. 2Macc   :  277
+  22. Job     :  763
+  23. Ps      : 2082
+  24. Prov    :  589
+  25. Eccl    :  186
+  26. Song    :   95
+  27. Wis     :  202
+  28. Sir     :  949
+  29. Isa     :  899
+  30. Jer     :  845
+  31. Lam     :  107
+  32. Bar     :  105
+  33. Ezek    :  694
+  34. Dan     :  280
+  35. Hos     :  183
+  36. Joel    :   62
+  37. Amos    :  123
+  38. Obad    :   20
+  39. Jonah   :   30
+  40. Mic     :   87
+  41. Nah     :   39
+  42. Hab     :   52
+  43. Zeph    :   48
+  44. Hag     :   23
+  45. Zech    :  168
+  46. Mal     :   46
+  47. Matt    :  674
+  48. Mark    :  219
+  49. Luke    :  416
+  50. John    :  405
+  51. Acts    :  442
+  52. Rom     :  189
+  53. 1Cor    :  181
+  54. 2Cor    :  144
+  55. Gal     :   60
+  56. Eph     :   79
+  57. Phil    :   52
+  58. Col     :   43
+  59. 1Thess  :   35
+  60. 2Thess  :   26
+  61. 1Tim    :   71
+  62. 2Tim    :   58
+  63. Titus   :   37
+  64. Phlm    :   14
+  65. Heb     :  169
+  66. Jas     :   53
+  67. 1Pet    :   46
+  68. 2Pet    :   33
+  69. 1John   :   51
+  70. 2John   :    5
+  71. 3John   :    4
+  72. Jude    :   17
+  73. Rev     :  196
+
+3. DIAGNOSTICS & OSIS2MOD REPORT
+------------------------------------------------------------------------
+  osis2mod stderr:         You are running osis2mod: $Rev: 3769 $ (SWORD: 1.9.0) | SUCCESS: osis2mod: has finished its work and will now rest
+  Unmapped books:          0 []
+  Malformed OCR headings:  0 []
+  osis2mod ERRORs:         0
+  osis2mod WARNINGs:       0
+  osis2mod V11N appends:   865 (Vulgate/DR verse numbers appended to nearest Catholic verse; zero content dropped)
+  V11N appends by book:
+    Ps      : 613
+    Sir     : 105
+    Tob     : 26
+    Jdt     : 20
+    Joel    : 18
+    1Kgs    : 14
+    Num     : 7
+    1Chr    : 7
+    Esth    : 6
+    Lev     : 5
+    Neh     : 5
+    Job     : 5
+    Deut    : 3
+    1Macc   : 3
+    Ezek    : 3
+    Hos     : 3
+    Exod    : 2
+    Josh    : 2
+    2Chr    : 2
+    2Macc   : 2
+    Wis     : 2
+    Dan     : 2
+    Zech    : 2
+    Gen     : 1
+    2Sam    : 1
+    Eccl    : 1
+    Song    : 1
+    Jer     : 1
+    Amos    : 1
+    Nah     : 1
+    Hag     : 1
+  Special chapter remappings (to prevent osis2mod 1.9.0 chapter-overflow hang):
+    - Esth ch. 11-16 (63 verse notes) -> appended to Esth.10.3 with chapter headers
+    - Mal ch. 4:1-6  (6 verse notes)  -> mapped to Mal.3:19-24 with [Malachi 4:v] prefix
+
+4. DIATHEKE VERIFICATION QUERIES
+------------------------------------------------------------------------
+  [Tob 1:1  ] Tobit 1:1: Ver. 1. Tobias, “good God,” ( T.) is styled Tobis, by the ancient Latin version and S. Ambrose, and Tobit by the Greek and Syriac. These copies and t...
+  [Jdt 1:1  ] Judith 1:1: Ver. 1. Now, refers to the internal purpose of the author. S. Greg. hom 2. in Ezec. W. Many of the books begin with And; shewing their connection. T...
+  [Wis 1:1  ] Wisdom 1:1: Ver. 1. Goodness. Entertain just sentiments of the Deity, and avoid all duplicity. This truth is placed in the strongest light in the five first cha...
+  [Sir 1:1  ] Sirach 1:1: Ver. 1. Wisdom. In this book, Wisdom is taken for the Deity, the Son, or the gift communicated to men. Prov. 3:19. Wisd. 7:25. C. (Haydock)
+  [Bar 1:1  ] Baruch 1:1: Ver. 1. Babylonia. Sept. “Babylon,” where Jechonias was in prison, ( H.) now the 5th year. v. 2. Baruch accompanied his brother Saraias. Jer. 51:59....
+  [Bar 6:1  ] Baruch 6:1: A copy. Sept. place this after the Lamentations, which follow Baruch. H.—Jeremias wrote it before the captives departed. Baruch read it to them at B...
+  [Dan 13:1 ] Daniel 13:1: This history of Susanna, in all the ancient Greek and Latin Bibles, was placed in the beginning of the Book of Daniel, till S. Jerom, in his transl...
+  [Dan 14:1 ] Daniel 14:1: Ver. 1. Guest. It seems most probable that the king here spoken of was Evilmerodac, the son and successor of Nabuchodonosor, and a great favourer o...
+  [1Macc 1:1] I Maccabees 1:1: Ver. 1. Now. Lit. “And.” H.—Thus many Heb. books commence, as Ex. Jos. Bar. &c. C.—Greece, over the whole. He was chosen generalissimo. H.—He c...
+  [2Macc 1:1] II Maccabees 1:1: Ver. 1. Egypt. They are invited to worship at Jerusalem. M.—It seems these were most considered; perhaps being more numerous. C.—They had also...
+  [Esth 10:3] Esther 10:3: Ver. 3. Seed. Benjamin (Itin.) informs us, that both he and the queen were buried in the chief city of the Medes, which he calls “the great Hamda;”...
+  [Gen 1:1  ] Genesis 1:1: Ver. 1. Beginning. As St. Matthew begins his Gospel with the same title as this work, the Book of the Generation, or Genesis, so St. John adopts th...
+  [Mal 3:24 ] Malachi 3:24: [Malachi 4:6] Ver. 6. Heart, &c. By bringing over the Jews to the faith of Christ, he shall reconcile them to their fathers, viz. the patriarchs a...
+  [Matt 1:1 ] Matthew 1:1: Ver. 1. The first English Testament, divided into verses, was that printed at Geneva, by Conrad Badius, in the year 1557. A.—“The book of the Gener...
+  [Rev 22:20] Revelation of John 22:20: Ver. 20–21. He that giveth testimony of these things, i.e. God, and Jesus Christ by an Angel, saith, surely, (or even so, or truly, th...
+
+5. ZIP ARCHIVE LAYOUT (unzip -l Haydock_Catholic.zip)
+------------------------------------------------------------------------
+Archive:  Haydock_Catholic.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-12-27 08:52   mods.d/
+      371  2026-12-27 08:52   mods.d/haydock.conf
+        0  2026-12-27 08:50   modules/
+        0  2026-12-27 08:50   modules/comments/
+        0  2026-12-27 08:50   modules/comments/zcom/
+        0  2026-12-27 08:57   modules/comments/zcom/haydock/
+   286590  2026-12-27 08:57   modules/comments/zcom/haydock/ot.bzv
+  6063315  2026-12-27 08:57   modules/comments/zcom/haydock/ot.bzz
+  1052250  2026-12-27 08:57   modules/comments/zcom/haydock/nt.bzz
+    10944  2026-12-27 08:57   modules/comments/zcom/haydock/ot.bzs
+    82480  2026-12-27 08:57   modules/comments/zcom/haydock/nt.bzv
+      336  2026-12-27 08:57   modules/comments/zcom/haydock/nt.bzs
+---------                     -------
+  7496286                     12 files
