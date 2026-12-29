@@ -1,6 +1,6 @@
 # Haydock Catholic Bible Commentary — AndBible SWORD Module
 
-Compiled native, verse-indexed SWORD commentary module (`zCom`, `Versification=Catholic`) of George Leo Haydock's *Catholic Bible Commentary* with complete 73-book Catholic canon and Deuterocanonical coverage.
+Compiled native, verse-indexed SWORD commentary module (`zCom`, `Versification=Catholic`) of George Leo Haydock's *Catholic Bible Commentary* with complete 73-book Catholic canon and Deuterocanonical coverage. Existing SWORD modules online are often compiled without Deuterocanonical coverage, which has motivated the development of this project.
 
 ## Deliverables
 
@@ -19,7 +19,7 @@ Compiled native, verse-indexed SWORD commentary module (`zCom`, `Versification=C
 
 ## Rebuilding from the EPUB
 
-Place the source EPUB (`Haydock Catholic Bible Comment - Haydock_ George Leo_3948.epub`) in the project root, then run:
+On a Linux/WSL environment, run:
 
 ```bash
 sudo apt-get update && sudo apt-get install -y libsword-utils diatheke python3-venv zip
@@ -33,3 +33,13 @@ osis2mod build_sword/modules/comments/zcom/haydock haydock.osis.xml -v Catholic 
 ```
 
 Then write `build_sword/mods.d/haydock.conf` and zip `mods.d` and `modules` from inside `build_sword/`.
+
+### Source
+
+Haydock's Catholic Bible Commentary
+Rev. George Leo Haydock
+Edward Dunigan and Brother, 1859
+
+Public domain.
+Digitized source: Internet Archive
+https://archive.org/details/haydock-catholic-bible-comment-haydock-george-leo-3948

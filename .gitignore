@@ -6,4 +6,3 @@ haydock.osis.xml
 osis2mod.stdout.log
 osis2mod.stderr.log
 parse_stats.json
-*.epub
